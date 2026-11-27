@@ -17,11 +17,9 @@ My core interests:
 - Web development
 - (Game-)security & anti-cheat research
 - Reverse engineering 
-- Embedded systems & bare-metal programming
 - High-performance backend systems
 - Machine learning
 - Graphics processing
-- Mobile Development
 
 Based in Germany.
 
@@ -35,28 +33,24 @@ Based in Germany.
 - Database-backed systems (PostgreSQL, Cassandra, Mongodb, Redis, yadda yadda)
 - Observability and traceability
 
-### Game Security & Reverse Engineering
-- Researching anti-cheat techniques and bypass vectors
+### (Game-) Security & Reverse Engineering
+- Hobbyist researching anti-cheat and malware defense and evasion techniques
 - Analyzing binaries and runtime behavior
 - Working with x86/x64 assembly
-- Building proof-of-concept detection systems
 
 ## Tech Stack
 
 ### Languages
-- Kotlin
-- Java
-- C
-- C++
+- Java/Kotlin
+- C/C++
 - C#
-- TypeScript / JavaScript
 - x86/x64 Assembly
 
 ### Tools & Environment
 
 #### Familiar Environments
-- Linux
 - Windows
+- Linux
   
 #### Deployment, OPS & Automation
 - CI/CD
@@ -77,38 +71,37 @@ Based in Germany.
 
 #### VCS
 - Git
+- Perforce (P4): basic experience managing Unreal Engine C++ projects
 
-#### Other tools that i have worked with
-- Different IDEs like IntellijIdea, VS Code, Android Studio, Visual Studio, QT Creator
-- Elasticsearch/Opensearch
-- Ghidra/Ida
+
+<details>
+  <summary><b>Other tools that I have worked with</b></summary>
+
+<br>
+
+Other tools I have worked with over the years include:
+
+- Different IDEs like IntelliJ IDEA, VS Code, Android Studio, Visual Studio, Qt Creator
+- Elasticsearch / OpenSearch
+- Ghidra / IDA
 - x64dbg
 - WinDbg
-- Processhacker
-- VMWare/VirtualBox
-- Windows Kernel development kit (WDK)
+- Process Hacker (System Informer)
+- VMware / VirtualBox
+- Windows Driver Kit (WDK)
 - Cheat Engine
 - ReClass.NET
-- Hetzner Cloud/Hetzner Robot, OVH Cloud/Baremetal
+- Hetzner Cloud / Hetzner Robot, OVH Cloud / Baremetal
 - Compose Multiplatform
-- JNI/JVMTI (Java native interface/Java virtual machine tool interface)
-- QT 
+- JNI / JVMTI, FFM in later JVM environments
+- SCIP Solver to help solving a constrained combinatorial optimization problem with >10^20 possible combinations
+- Qt
 
 **... and the list goes on**
+</details>
 
-*I have worked with many tools since starting my journey as a developer, and the list grows every day.*
-*The opportunity of learning something new every day, is what makes software engineering so fun to me.*
-
----
-
-## Current Direction
-
-Actively working toward:
-- Entry- to mid-level web development roles, preferably in the backend
-- Entry-level security research/anti-cheat engineering roles
-- Entry-level game development roles
-- Deepening knowledge in reverse engineering
-- Strengthening low-level systems expertise
+*I have worked with many tools eversince taking the first step into the world of software engineering at the age of 13, and the list grows every day.*
+*The opportunity of learning something new every day and the ease of solving real problems is what makes software engineering so fun to me.*
 
 ---
 
