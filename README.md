@@ -38,44 +38,47 @@ Based in Germany.
 - Analyzing binaries and runtime behavior
 - Working with x86/x64 assembly
 
-## Tech Stack
+<details>
+  <summary><h3>Learn more about my tech Stack</h3></summary>
+
+<br>
 
 ### Languages
-- Java/Kotlin
-- C/C++
+- Java / Kotlin
+- C / C++
 - C#
-- x86/x64 Assembly
+- x86 / x64 Assembly
 
 ### Tools & Environment
 
 #### Familiar Environments
 - Windows
 - Linux
-  
-#### Deployment, OPS & Automation
+
+#### Deployment, Ops & Automation
 - CI/CD
 - Ansible
 - Tailscale VPN
-- Grafana OSS, Grafana Loki, Signoz, Prometheus, OpenTelemetry
+- Grafana OSS, Grafana Loki, SigNoz, Prometheus, OpenTelemetry
 - Docker, Docker Swarm, Kubernetes (K3s)
 
 #### SQL & NoSQL Databases
-- PostgreSQL, SQLServer, MariaDB
+- PostgreSQL, SQL Server, MariaDB
 - MongoDB
 - Cassandra
 - Redis
 
 #### Build Tools
 - Gradle / Maven
-- CMAKE
+- CMake
 
 #### VCS
 - Git
 - Perforce (P4): basic experience managing Unreal Engine C++ projects
 
-
+</details>
 <details>
-  <summary><b>Other tools that I have worked with</b></summary>
+  <summary><h3>Other tools that I have worked with</h3></summary>
 
 <br>
 
